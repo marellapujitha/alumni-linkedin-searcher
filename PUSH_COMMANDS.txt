@@ -1,0 +1,46 @@
+═══════════════════════════════════════════════════════════════
+                    COPY AND PASTE THESE COMMANDS
+═══════════════════════════════════════════════════════════════
+
+Step 1: Navigate to the correct folder
+───────────────────────────────────────────────────────────────
+cd /Users/equipp/Desktop/Alumni/Alumni
+
+
+Step 2: Verify you're in the right place
+───────────────────────────────────────────────────────────────
+pwd
+
+(Should show: /Users/equipp/Desktop/Alumni/Alumni)
+
+
+Step 3: Push to GitHub
+───────────────────────────────────────────────────────────────
+git push -u origin main
+
+
+Step 4: Enter credentials when prompted
+───────────────────────────────────────────────────────────────
+Username: marellapujitha
+Password: [Your GitHub Personal Access Token]
+
+Get token from: https://github.com/settings/tokens
+- Click "Generate new token (classic)"
+- Select "repo" scope
+- Copy the token and paste as password
+
+
+Step 5: Verify on GitHub
+───────────────────────────────────────────────────────────────
+Go to: https://github.com/marellapujitha/alumni-linkedin-searcher
+Check that all files are there
+
+
+Step 6: Submit
+───────────────────────────────────────────────────────────────
+Submit this URL for your assignment:
+https://github.com/marellapujitha/alumni-linkedin-searcher
+
+═══════════════════════════════════════════════════════════════
+                            DONE! 🎉
+═══════════════════════════════════════════════════════════════

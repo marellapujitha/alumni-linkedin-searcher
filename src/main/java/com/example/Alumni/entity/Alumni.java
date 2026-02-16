@@ -32,6 +32,7 @@ public class Alumni {
 
     private String location;
 
+    @Column(length = 1000)
     private String linkedinHeadline;
 
     private Integer passoutYear;
