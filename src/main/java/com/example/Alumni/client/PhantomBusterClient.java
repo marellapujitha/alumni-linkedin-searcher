@@ -47,20 +47,16 @@ public class PhantomBusterClient {
             
             if (rootNode.has("data") && rootNode.get("data").has("output")) {
                 String output = rootNode.get("data").get("output").asText();
-                
                 String csvUrl = extractCsvUrl(output);
+                
                 if (csvUrl != null) {
-                    System.out.println("Fetching CSV from: " + csvUrl);
                     ResponseEntity<String> csvResponse = restTemplate.getForEntity(csvUrl, String.class);
                     alumniList = parseCsvData(csvResponse.getBody(), request);
                 }
             }
             
-            System.out.println("Fetched " + alumniList.size() + " alumni from PhantomBuster");
-            
         } catch (Exception e) {
-            System.err.println("PhantomBuster API Error: " + e.getMessage());
-            e.printStackTrace();
+            System.err.println("Error fetching alumni data: " + e.getMessage());
         }
         
         return alumniList;
